@@ -1,1 +1,19 @@
 @import "tailwindcss";
+
+.bg-button{
+    background-color: #191919;
+}
+
+.destino-item{
+    transition: transform 0.3s ease;
+}
+
+.destino-item:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.destino-item:hover h4{
+    color: rebeccapurple;
+    cursor: pointer;
+}
