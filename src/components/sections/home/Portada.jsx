@@ -2,91 +2,149 @@ import imageHotel from '../../../assets/image/imagePortada.png';
 
 const Portada = () => {
     return (
-        <div className='bg-black min-h-screen flex items-center justify-center text-white px-2'>
+        <div className="bg-black min-h-[100vh] flex flex-col items-center justify-center text-white px-2 py-0">
             <div className='img-portada absolute inset-0'>
                 <img src={imageHotel} alt="Portada" className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-black/60"></div>
             </div>
-            <div className='relative z-10 flex flex-col items-center w-full'>
-                <div className='w-full max-w-4xl'>
-                    {/* <h1 className="text-7xl font-bold text-center ">Vive la Experiencia Gran Vista Hotel</h1> */}
-                    <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-center">
-                        Vive la Experiencia Gran Vista Hotel
+            <div className="w-full z-10 min-h-screen relative container">
+                <div className="absolute w-full md:h-[350px] bottom-19 md:bottom-7 flex flex-col gap-6 container px-5">
+                    <h1 className="text-3xl md:text-6xl font-bold mb-4 text-center md:text-left">
+                        Find Your Best Staycation
                     </h1>
-                </div>
-                <div className='h-18 w-full max-w-4xl bg-black/60 z-20 mt-6 flex flex-col md:flex-row justify-between items-center gap-4 p-4 
-                       rounded-2xl'>
-                    {/* Columna 1 */}
-                    <div className="flex-1 flex flex-col items-center md:items-center w-full md:w-auto">
-                        <div className="w-full flex justify-center">
-                            <div className="flex items-center bg-transparent border-2 border-amber-50 rounded-2xl w-full max-w-xs">
-                                <span className="pl-2 pr-1 text-amber-50 flex items-center">
-                                    <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24"
-                                        stroke="currentColor">
-                                        <circle cx="11" cy="11" r="8" stroke="currentColor" strokeWidth="2" fill="none" />
-                                        <line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" strokeWidth="2" />
-                                    </svg>
-                                </span>
-                                <input
-                                    type="search"
-                                    placeholder="Buscar..."
-                                    className="p-2 bg-transparent text-white placeholder:text-gray-500 flex-1 rounded-2xl border-none 
-                                           focus:outline-none w-full max-w-xs"
-                                />
+                    <div className="rounded-2xl bg-white min-h-[250px] text-black flex flex-col md:flex-row justify-between overflow-hidden p-4 
+                    md:p-6">
+                        <form className="w-full">
+                            {/* Inputs */}
+                            <div className="flex flex-col md:flex-row w-full gap-4">
+                                <div className="rounded-md flex-1 flex-col h-full px-2 md:px-4 pt-3 md:pt-5">
+                                    <div className="mb-3 md:mb-5">
+                                        <span className="text-sm md:text-base font-bold">Location</span>
+                                    </div>
+                                    <div className="flex items-center w-full min-h-[50px] md:min-h-[56px] bg-[#f6f6f6] rounded px-3 py-2">
+                                        <svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            className="h-5 w-5 md:h-6 md:w-6 text-gray-700 mr-2"
+                                            fill="none"
+                                            viewBox="0 0 24 24"
+                                            stroke="currentColor"
+                                        >
+                                            <path
+                                                strokeLinecap="round"
+                                                strokeLinejoin="round"
+                                                strokeWidth="2"
+                                                d="M12 11c1.104 0 2-.896 2-2s-.896-2-2-2-2 .896-2 2 .896 2 2 2zm0 10c-4.418 0-8-7.163-8-10a8 8 0 1 1 16 0c0 2.837-3.582 10-8 10z"
+                                            />
+                                        </svg>
+                                        <select className="w-full h-full rounded text-gray-700 focus:outline-none">
+                                            <option value="">Selecciona opción 1</option>
+                                            <option value="opcion1">Opción 1</option>
+                                            <option value="opcion2">Opción 2</option>
+                                            <option value="opcion3">Opción 3</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                {/* Repite columnas iguales */}
+                                <div className="rounded-md flex-1 flex-col h-full px-2 md:px-4 pt-3 md:pt-5">
+                                    <div className="mb-3 md:mb-5">
+                                        <span className="text-sm md:text-base font-bold">Check-in and Check-out Date</span>
+                                    </div>
+                                    <div className="flex items-center w-full min-h-[50px] md:min-h-[56px] bg-[#f6f6f6] rounded px-3 py-2">
+                                        <svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            className="h-5 w-5 md:h-6 md:w-6 text-gray-700 mr-2"
+                                            fill="none"
+                                            viewBox="0 0 24 24"
+                                            stroke="currentColor"
+                                        >
+                                            <path
+                                                strokeLinecap="round"
+                                                strokeLinejoin="round"
+                                                strokeWidth="2"
+                                                d="M12 11c1.104 0 2-.896 2-2s-.896-2-2-2-2 .896-2 2 .896 2 2 2zm0 10c-4.418 0-8-7.163-8-10a8 8 0 1 1 16 0c0 2.837-3.582 10-8 10z"
+                                            />
+                                        </svg>
+                                        <select className="w-full h-full rounded text-gray-700 focus:outline-none">
+                                            <option value="">Selecciona opción 1</option>
+                                            <option value="opcion1">Opción 1</option>
+                                            <option value="opcion2">Opción 2</option>
+                                            <option value="opcion3">Opción 3</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div className="rounded-md flex-1 flex-col h-full px-2 md:px-4 pt-3 md:pt-5">
+                                    <div className="mb-3 md:mb-5">
+                                        <span className="text-sm md:text-base font-bold">Guest and Rooms</span>
+                                    </div>
+                                    <div className="flex items-center w-full min-h-[50px] md:min-h-[56px] bg-[#f6f6f6] rounded px-3 py-2">
+                                        <svg
+                                            xmlns="http://www.w3.org/2000/svg"
+                                            className="h-5 w-5 md:h-6 md:w-6 text-gray-700 mr-2"
+                                            fill="none"
+                                            viewBox="0 0 24 24"
+                                            stroke="currentColor"
+                                        >
+                                            <path
+                                                strokeLinecap="round"
+                                                strokeLinejoin="round"
+                                                strokeWidth="2"
+                                                d="M12 11c1.104 0 2-.896 2-2s-.896-2-2-2-2 .896-2 2 .896 2 2 2zm0 10c-4.418 0-8-7.163-8-10a8 8 0 
+                                                1 1 16 0c0 2.837-3.582 10-8 10z"
+                                            />
+                                        </svg>
+                                        <select className="w-full h-full rounded text-gray-700 focus:outline-none">
+                                            <option value="">Selecciona opción 1</option>
+                                            <option value="opcion1">Opción 1</option>
+                                            <option value="opcion2">Opción 2</option>
+                                            <option value="opcion3">Opción 3</option>
+                                        </select>
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-                    </div>
-                    {/* Columna 2 */}
-                    <div className="flex-1 flex flex-col justify-center items-center w-full">
-                        <div className="flex gap-4 justify-between items-center w-full max-w-xs mx-auto">
-                            {/* Botón Check In */}
-                            <button className="flex items-center gap-2 bg-button hover:bg-gray-800 text-white font-bold rounded-2xl shadow-md 
-                                   px-2 h-10 w-full max-w-xs md:px-4 md:h-12 md:max-w-xs justify-center">
-                                <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24"
-                                    stroke="currentColor">
-                                    <rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" strokeWidth="2" fill="none" />
-                                    <rect x="7" y="11" width="2" height="2" fill="currentColor" />
-                                    <rect x="15" y="11" width="2" height="2" fill="currentColor" />
-                                    <rect x="11" y="11" width="2" height="2" fill="currentColor" />
-                                    <rect x="7" y="15" width="2" height="2" fill="currentColor" />
-                                    <rect x="15" y="15" width="2" height="2" fill="currentColor" />
-                                    <rect x="11" y="15" width="2" height="2" fill="currentColor" />
-                                    <rect x="9" y="3" width="6" height="4" rx="1" stroke="currentColor" strokeWidth="2" fill="none" />
-                                </svg>
-                                <span className="flex-1 text-center whitespace-nowrap text-sm md:text-lg">Check In</span>
-                            </button>
-                            <button className="flex items-center gap-2 bg-button hover:bg-gray-800 text-white font-bold rounded-2xl shadow-md 
-                                   px-2 h-10 w-full max-w-xs md:px-4 md:h-12 md:max-w-xs justify-center">
-                                <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24"
-                                    stroke="currentColor">
-                                    <rect x="3" y="7" width="18" height="13" rx="2" stroke="currentColor" strokeWidth="2" fill="none" />
-                                    <rect x="7" y="11" width="2" height="2" fill="currentColor" />
-                                    <rect x="15" y="11" width="2" height="2" fill="currentColor" />
-                                    <rect x="11" y="11" width="2" height="2" fill="currentColor" />
-                                    <rect x="7" y="15" width="2" height="2" fill="currentColor" />
-                                    <rect x="15" y="15" width="2" height="2" fill="currentColor" />
-                                    <rect x="11" y="15" width="2" height="2" fill="currentColor" />
-                                    <rect x="9" y="3" width="6" height="4" rx="1" stroke="currentColor" strokeWidth="2" fill="none" />
-                                </svg>
-                                <span className="w-full text-center whitespace-nowrap text-sm md:text-lg">Check Out</span>
-                            </button>
-                        </div>
-                    </div>
-                    {/* Columna 3 */}
-                    <div className="flex-1 flex flex-col items-center justify-center w-full">
-                        <button className="flex items-center gap-2 bg-purple-700 hover:bg-purple-900 text-white font-bold rounded-2xl shadow-md 
-                               px-2 h-10 w-full max-w-xs md:px-4 md:h-12 md:max-w-xs justify-center mt-0">
-                            <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 md:h-6 md:w-6" fill="none" viewBox="0 0 24 24"
-                                stroke="currentColor">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 17l4 4 4-4m-4-5v9" />
-                                <rect x="3" y="3" width="18" height="13" rx="2" stroke="currentColor" strokeWidth="2" fill="none" />
-                            </svg>
-                            <span className="text-sm md:text-lg">Reservas</span>
-                        </button>
+                            <div className="flex flex-col md:flex-row w-full gap-4 mt-6 px-2 md:px-5">
+                                <div className="flex-1 flex flex-col md:flex-row gap-2 md:gap-3 items-center">
+                                    {/* Label */}
+                                    <span className="w-full md:w-auto font-semibold text-sm md:text-base mb-2 md:mb-0">
+                                        Filter
+                                    </span>
+
+                                    {/* Botones */}
+                                    <div className="w-full grid grid-cols-2 gap-2 md:flex md:flex-row md:gap-3">
+                                        <button className="w-full md:w-auto bg-gray-200 text-black font-bold rounded-md h-10 px-4 hover:bg-black 
+                                        hover:text-white">
+                                            Botón 1
+                                        </button>
+                                        <button className="w-full md:w-auto bg-gray-200 text-black font-bold rounded-md h-10 px-4 hover:bg-black 
+                                        hover:text-white">
+                                            Botón 2
+                                        </button>
+                                        <button className="w-full md:w-auto bg-gray-200 text-black font-bold rounded-md h-10 px-4 hover:bg-black 
+                                        hover:text-white">
+                                            Botón 3
+                                        </button>
+                                        <button className="w-full md:w-auto bg-gray-200 text-black font-bold rounded-md h-10 px-4 hover:bg-black 
+                                        hover:text-white">
+                                            Botón 4
+                                        </button>
+                                    </div>
+                                </div>
+
+                                {/* Segunda columna con botón submit */}
+                                <div className="flex w-full md:w-auto justify-center md:justify-end items-center">
+                                    <button
+                                        type="submit"
+                                        className="bg-black text-white font-bold rounded-md h-12 px-6 w-full md:w-auto hover:bg-gray-900"
+                                    >
+                                        Submit
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
                     </div>
                 </div>
             </div>
-        </div>
+        </div >
     );
 };
 
