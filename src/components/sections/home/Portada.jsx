@@ -2,18 +2,18 @@ import imageHotel from '../../../assets/image/imagePortada.png';
 
 const Portada = () => {
     return (
-        <div className="bg-black min-h-[100vh] flex flex-col items-center justify-center text-white px-2 py-0">
+        <div className="bg-black min-h-[100vh] flex flex-col items-center justify-center text-white px-5 py-0 ">
             <div className='img-portada absolute inset-0'>
                 <img src={imageHotel} alt="Portada" className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-black/60"></div>
             </div>
-            <div className="w-full z-10 min-h-screen relative container">
-                <div className="absolute w-full md:h-[350px] bottom-19 md:bottom-7 flex flex-col gap-6 container px-5">
-                    <h1 className="text-3xl md:text-6xl font-bold mb-4 text-center md:text-left">
+            <div className="w-full z-10 min-h-screen relative">
+                <div className="absolute w-full md:h-[350px] bottom-19 md:bottom-1 flex flex-col gap-6 ">
+                    <h1 className="text-3xl md:text-6xl  mb-4 text-center md:text-left">
                         Find Your Best Staycation
                     </h1>
-                    <div className="rounded-2xl bg-white min-h-[250px] text-black flex flex-col md:flex-row justify-between overflow-hidden p-4 
-                    md:p-6">
+                    <div className="rounded-2xl bg-white min-h-[220px] text-black flex flex-col md:flex-row justify-between overflow-hidden p-4 
+                    md:p-2">
                         <form className="w-full">
                             {/* Inputs */}
                             <div className="flex flex-col md:flex-row w-full gap-4">

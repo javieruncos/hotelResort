@@ -8,12 +8,13 @@
     transition: transform 0.3s ease;
 }
 
-.destino-item:hover{
+.destino-item:hover img{
     transform: scale(1.05);
     cursor: pointer;
+    transition: transform 0.5s ease;
 }
 
 .destino-item:hover h4{
-    color: rebeccapurple;
+    color:#5c5a5a ;
     cursor: pointer;
 }
