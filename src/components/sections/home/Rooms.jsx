@@ -1,0 +1,39 @@
+import React from 'react';
+import Cardrooms from '../Cardrooms';
+
+const Rooms = () => {
+    return (
+        <div className='container px-5 py-5  mx-auto'>
+            <h1 className='text-3xl font-bold pb-3'>Top trending hotel in worldwide</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                dolore magna aliqua.
+            </p>
+            <div className='py-3 w-full flex justify-start gap-5'>
+                <div className='w-full flex flex-col md:flex-row gap-4'>
+                    <div className='w-full h-[50px] md:h-[70px]  flex flex-wrap md:flex-nowrap justify-start 
+                    gap-2 md:gap-3.5 items-center mb-2 md:mb-0'>
+                        <button className='px-4 py-2 md:px-5 md:py-3 bg-gray-300 rounded-md text-sm md:text-
+                        base'>localidad</button>
+                        <button className='px-4 py-2 md:px-5 md:py-3 bg-gray-300 rounded-md text-sm md:text-
+                        base'>localidad</button>
+                        <button className='px-4 py-2 md:px-5 md:py-3 bg-gray-300 rounded-md text-sm md:text-
+                        base'>localidad</button>
+                        <button className='px-4 py-2 md:px-5 md:py-3 bg-gray-300 rounded-md text-sm md:text-
+                        base'>localidad</button>
+                    </div>
+                    <div className='w-full h-[50px] md:h-[70px]  flex md:justify-end items-center'>
+                       <button className='px-4 py-2 md:px-5 md:py-3 bg-gray-300 rounded-md text-sm md:text-
+                        base'>localidad</button>
+                    </div>
+                </div>
+            </div>
+            <div className='py-5 grid grid-cols-1 md:grid-cols-3 gap-5'>
+               <Cardrooms></Cardrooms>
+               <Cardrooms></Cardrooms>
+               <Cardrooms></Cardrooms>
+            </div>
+        </div>
+    );
+};
+
+export default Rooms;
