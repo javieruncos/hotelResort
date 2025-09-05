@@ -12,7 +12,8 @@ const Portada = () => {
                     <h1 className="text-3xl md:text-6xl  mb-4 text-center md:text-left">
                         Find Your Best Staycation
                     </h1>
-                    <div className="rounded-2xl bg-white min-h-[220px] text-black flex flex-col md:flex-row justify-between overflow-hidden p-4 
+                    <div className="rounded-2xl bg-white min-h-[220px] text-black flex flex-col md:flex-row justify-
+                    between overflow-hidden p-4 
                     md:p-2">
                         <form className="w-full">
                             {/* Inputs */}
@@ -21,7 +22,8 @@ const Portada = () => {
                                     <div className="mb-3 md:mb-5">
                                         <span className="text-sm md:text-base font-bold">Location</span>
                                     </div>
-                                    <div className="flex items-center w-full min-h-[50px] md:min-h-[56px] bg-[#f6f6f6] rounded px-3 py-2">
+                                    <div className="flex items-center w-full min-h-[50px] md:min-h-[56px] bg-[#f6f6f6] 
+                                    rounded px-3 py-2">
                                         <svg
                                             xmlns="http://www.w3.org/2000/svg"
                                             className="h-5 w-5 md:h-6 md:w-6 text-gray-700 mr-2"
@@ -48,9 +50,11 @@ const Portada = () => {
                                 {/* Repite columnas iguales */}
                                 <div className="rounded-md flex-1 flex-col h-full px-2 md:px-4 pt-3 md:pt-5">
                                     <div className="mb-3 md:mb-5">
-                                        <span className="text-sm md:text-base font-bold">Check-in and Check-out Date</span>
+                                        <span className="text-sm md:text-base font-bold">Check-in and Check-out 
+                                            Date</span>
                                     </div>
-                                    <div className="flex items-center w-full min-h-[50px] md:min-h-[56px] bg-[#f6f6f6] rounded px-3 py-2">
+                                    <div className="flex items-center w-full min-h-[50px] md:min-h-[56px] bg-[#f6f6f6] 
+                                    rounded px-3 py-2">
                                         <svg
                                             xmlns="http://www.w3.org/2000/svg"
                                             className="h-5 w-5 md:h-6 md:w-6 text-gray-700 mr-2"
@@ -77,7 +81,8 @@ const Portada = () => {
                                     <div className="mb-3 md:mb-5">
                                         <span className="text-sm md:text-base font-bold">Guest and Rooms</span>
                                     </div>
-                                    <div className="flex items-center w-full min-h-[50px] md:min-h-[56px] bg-[#f6f6f6] rounded px-3 py-2">
+                                    <div className="flex items-center w-full min-h-[50px] md:min-h-[56px] bg-[#f6f6f6] 
+                                    rounded px-3 py-2">
                                         <svg
                                             xmlns="http://www.w3.org/2000/svg"
                                             className="h-5 w-5 md:h-6 md:w-6 text-gray-700 mr-2"
@@ -111,19 +116,23 @@ const Portada = () => {
 
                                     {/* Botones */}
                                     <div className="w-full grid grid-cols-2 gap-2 md:flex md:flex-row md:gap-3">
-                                        <button className="w-full md:w-auto bg-gray-200 text-black font-bold rounded-md h-10 px-4 hover:bg-black 
+                                        <button className="w-full md:w-auto bg-[#f7f7f7] text-black font-bold rounded-md 
+                                        h-10 px-4 hover:bg-black 
                                         hover:text-white">
                                             Botón 1
                                         </button>
-                                        <button className="w-full md:w-auto bg-gray-200 text-black font-bold rounded-md h-10 px-4 hover:bg-black 
+                                        <button className="w-full md:w-auto bg-[#f7f7f7] text-black font-bold rounded-md 
+                                        h-10 px-4 hover:bg-black 
                                         hover:text-white">
                                             Botón 2
                                         </button>
-                                        <button className="w-full md:w-auto bg-gray-200 text-black font-bold rounded-md h-10 px-4 hover:bg-black 
+                                        <button className="w-full md:w-auto bg-[#f7f7f7] text-black font-bold rounded-md 
+                                        h-10 px-4 hover:bg-black 
                                         hover:text-white">
                                             Botón 3
                                         </button>
-                                        <button className="w-full md:w-auto bg-gray-200 text-black font-bold rounded-md h-10 px-4 hover:bg-black 
+                                        <button className="w-full md:w-auto bg-[#f7f7f7] text-black font-bold rounded-md 
+                                        h-10 px-4 hover:bg-black 
                                         hover:text-white">
                                             Botón 4
                                         </button>
@@ -134,7 +143,8 @@ const Portada = () => {
                                 <div className="flex w-full md:w-auto justify-center md:justify-end items-center">
                                     <button
                                         type="submit"
-                                        className="bg-black text-white font-bold rounded-md h-12 px-6 w-full md:w-auto hover:bg-gray-900"
+                                        className="bg-black text-white font-bold rounded-md h-12 px-6 w-full md:w-auto 
+                                        hover:bg-gray-900"
                                     >
                                         Submit
                                     </button>

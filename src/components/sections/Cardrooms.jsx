@@ -3,7 +3,7 @@ import ubicacion from "../../assets/icons/location.png"
 
 const Cardrooms = () => {
     return (
-        <div className='h-[370px] my-5'>
+        <div className='h-[400px] my-5 '>
             <div className='h-[230px] rounded-2xl'>
                 <img src="https://images.pexels.com/photos/271619/pexels-photo-271619.jpeg" alt="rooms" className='w-full 
                 h-full object-cover rounded-2xl' />
@@ -19,7 +19,7 @@ const Cardrooms = () => {
                 </div>
                 <div className='pt-2'>
                     <span className='text-2xl font-bold'>$100</span>
-                    <p className='text-gray-400'>Lorem ipsum dolor sit amet.</p>
+                    <p className='text-gray-400'>incluye impuestos y tarifa</p>
                 </div>
             </div>
         </div>
