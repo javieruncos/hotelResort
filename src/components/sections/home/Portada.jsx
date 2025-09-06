@@ -119,22 +119,22 @@ const Portada = () => {
                                         <button className="w-full md:w-auto bg-[#f7f7f7] text-black font-bold rounded-md 
                                         h-10 px-4 hover:bg-black 
                                         hover:text-white">
-                                            Botón 1
+                                            Hoteles
                                         </button>
                                         <button className="w-full md:w-auto bg-[#f7f7f7] text-black font-bold rounded-md 
                                         h-10 px-4 hover:bg-black 
                                         hover:text-white">
-                                            Botón 2
+                                            Departamentos
                                         </button>
                                         <button className="w-full md:w-auto bg-[#f7f7f7] text-black font-bold rounded-md 
                                         h-10 px-4 hover:bg-black 
                                         hover:text-white">
-                                            Botón 3
+                                            resorts
                                         </button>
                                         <button className="w-full md:w-auto bg-[#f7f7f7] text-black font-bold rounded-md 
                                         h-10 px-4 hover:bg-black 
                                         hover:text-white">
-                                            Botón 4
+                                            cabañas
                                         </button>
                                     </div>
                                 </div>
@@ -146,7 +146,7 @@ const Portada = () => {
                                         className="bg-black text-white font-bold rounded-md h-12 px-6 w-full md:w-auto 
                                         hover:bg-gray-900"
                                     >
-                                        Submit
+                                        ver mas
                                     </button>
                                 </div>
                             </div>
