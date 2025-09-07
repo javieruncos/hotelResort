@@ -7,7 +7,8 @@ const Promo = () => {
             <div className='mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 pt-4'>
                 <div className='promo-item bg-gray-200 h-[350px] w-full rounded-2xl overflow-hidden flex items-center 
                 justify-center relative'>
-                    <img src="https://images.pexels.com/photos/5899275/pexels-photo-5899275.jpeg" alt="" className="w-full h-full object-cover"
+                    <img src="https://images.pexels.com/photos/5899275/pexels-photo-5899275.jpeg" alt="" className="w-
+                    full h-full object-cover"
                     />
                     <div className='absolute top-0 left-0 w-full h-full text-white bg-black/25 p-4 rounded'>
                         <div className='flex flex-col h-full w-full gap-4 pt-4 px-3'>
@@ -44,11 +45,12 @@ const Promo = () => {
                 <div className='mt-8 pt-5 grid grid-cols-1 md:grid-cols-2 gap-6 '>
                     <div className='promo-item  h-auto  w-full rounded-2xl overflow-hidden flex items-
                     center flex-col gap-3'>
-                        <div className='w-full h-[300px] flex flex-col md:flex-row bg-amber-500 rounded-2xl relative'>
+                        <div className='w-full h-[300px] flex flex-col md:flex-row  rounded-2xl relative'>
                             <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg" alt="hotel"
                                 className='w-full h-full object-cover rounded-2xl'
                             />
-                            <div className='absolute top-0 left-0 w-full h-full text-white bg-black/66 p-4 rounded-2xl backdrop-blur-md flex 
+                            <div className='absolute top-0 left-0 w-full h-full text-white bg-black/86 pt-5 px-5 rounded-2xl 
+                            backdrop-blur-md flex 
                             flex-col'>
                                 <div className='w-80 h-full flex flex-col  gap-3  px-3'>
                                     <i className="bi bi-globe text-3xl"></i>
@@ -59,11 +61,12 @@ const Promo = () => {
                             </div>
                         </div>
 
-                        <div className='w-full h-[300px] flex flex-col md:flex-row bg-amber-200 rounded-2xl relative'>
+                        <div className='w-full h-[300px] flex flex-col md:flex-row  rounded-2xl relative'>
                             <img src="https://images.pexels.com/photos/7546550/pexels-photo-7546550.jpeg" alt="hotel"
                                 className='w-full h-full object-cover rounded-2xl'
                             />
-                            <div className='absolute top-0 left-0 w-full h-full text-white bg-black/40 p-4 rounded-2xl  flex 
+                            <div className='absolute top-0 left-0 w-full h-full text-white bg-black/55 p-4 rounded-2xl  
+                            flex 
                             flex-col'>
                                 <div className='w-80 h-full flex flex-col justify-end items-start pb-7 gap-3  px-3'>
                                     <h4 className='text-2xl'>Hotel disponible</h4>
@@ -72,13 +75,15 @@ const Promo = () => {
                             </div>
                         </div>
                     </div>
-                    <div className='promo-item bg-gray-200 h-[612px]  w-full rounded-2xl overflow-hidden flex relative  ms:h-[400px]'>
+                    <div className='promo-item bg-gray-200 h-[612px]  w-full rounded-2xl overflow-hidden flex relative  
+                    ms:h-[400px]'>
                         <img src="https://images.pexels.com/photos/6492389/pexels-photo-6492389.jpeg" alt="hotel"
                             className='w-full h-full object-cover rounded-2xl'
                         />
                         <div className='absolute top-0 left-0 w-full h-full text-white bg-black/55 p-4 rounded flex'>
                             <div className='w-full h-full flex flex-col justify-center items-center  pb-7 gap-3  px-8'>
-                                <h4 className='text-3xl text-center'>Más allá del alojamiento, creando recuerdos para toda la vida.</h4>
+                                <h4 className='text-3xl text-center font-bold'>Más allá del alojamiento, creando 
+                                    recuerdos para toda la vida.</h4>
                             </div>
                         </div>
                     </div>

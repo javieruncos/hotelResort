@@ -5,7 +5,7 @@ const Rooms = () => {
     return (
         <div className='container px-5 py-5  mx-auto'>
             <h1 className='text-3xl font-bold pb-3 md:text-4xl'>Top trending hotel in worldwide</h1>
-            <p>Descubre los hoteles más populares del norte para una experiencia inolvidable.
+            <p className='text-gray-700'>Descubre los hoteles más populares del norte para una experiencia inolvidable.
             </p>
             <div className='py-3 w-full flex justify-start gap-5'>
                 <div className='w-full flex flex-col md:flex-row gap-4'>
@@ -44,7 +44,9 @@ const Rooms = () => {
             </div>
             <div className='py-5 mt-4'>
                 <h3 className='text-3xl font-bold pb-3 md:text-4xl'>Hoteles Mas visitados este mes</h3>
-                <p>Tendencias de hospitalidad excepcional que cautivan a los viajeros este mes.</p>
+                <p className='text-gray-700'>Tendencias de hospitalidad excepcional que cautivan
+                     a los viajeros este mes.
+                 </p>
             </div>
             <div className='py-5 grid grid-cols-1 md:grid-cols-4 gap-5'>
                 <Cardrooms></Cardrooms>
