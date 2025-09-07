@@ -5,7 +5,7 @@ import cabañas from "../../../assets/icons/house.png"
 const Destinos = () => {
     return (
         <div className='destinos container mx-auto px-5 py-20 mt-7'>
-            <h3 className='text-4xl font-bold pb-4'>Discover you destinations</h3>
+            <h3 className='text-4xl  pb-4'>Discover you destinations</h3>
             <p className='text-gray-700'>Lorem ipsum dolor, sit amet consectetur
                 adipisicing elit. Deleniti cum laboriosam
             </p>

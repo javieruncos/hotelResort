@@ -3,7 +3,7 @@ import React from 'react';
 const Promo = () => {
     return (
         <div className='promo container mx-auto px-5 py-5 mt-7'>
-            <h3 className='text-4xl font-bold'>Promociones Especiales</h3>
+            <h3 className='text-4xl '>Promociones Especiales</h3>
             <div className='mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 pt-4'>
                 <div className='promo-item bg-gray-200 h-[350px] w-full rounded-2xl overflow-hidden flex items-center 
                 justify-center relative'>
@@ -41,7 +41,7 @@ const Promo = () => {
                 </div>
             </div>
             <div className='mt-9 pt-8'>
-                <h4 className='text-4xl font-bold'>Conoce mas sobre nuestras promociones</h4>
+                <h4 className='text-4xl '>Conoce mas sobre nuestras promociones</h4>
                 <div className='mt-8 pt-5 grid grid-cols-1 md:grid-cols-2 gap-6 '>
                     <div className='promo-item  h-auto  w-full rounded-2xl overflow-hidden flex items-
                     center flex-col gap-3'>
