@@ -2,10 +2,10 @@ import imageHotel from '../../../assets/image/imagePortada.png';
 
 const Portada = () => {
     return (
-        <div className="min-h-[100vh] md:min-h-[500px] bg-amber-200 flex flex-col items-center justify-center text-white  py-0 relative ">
-            <img src={imageHotel} alt="Portada" className="w-full min-h-[100vh] md:min-h-[600px] object-cover" />
+        <div className="h-[850px] md:h-[650px] bg-amber-200 flex flex-col items-center justify-center text-white  py-0 relative ">
+            <img src={imageHotel} alt="Portada" className="w-full h-[850px] md:min-h-[600px] object-cover" />
             <div className="w-full z-10 h-full absolute top-0 left-0 flex items-center justify-center">
-                <div className="absolute w-full md:h-[350px] bottom-0 md:bottom-1 flex flex-col gap-6 px-5 ">
+                <div className="absolute w-full md:h-[350px] bottom-20 md:bottom-1 flex flex-col gap-6 px-5 ">
                     <h1 className="text-3xl md:text-6xl  mb-4 text-center md:text-left">
                         Find Your Best Staycation
                     </h1>
