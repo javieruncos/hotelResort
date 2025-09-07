@@ -5,7 +5,7 @@ const Portada = () => {
         <div className="bg-black min-h-[100vh] flex flex-col items-center justify-center text-white px-5 py-0 ">
             <div className='img-portada absolute inset-0'>
                 <img src={imageHotel} alt="Portada" className="w-full h-full object-cover" />
-                <div className="absolute inset-0 bg-black/60"></div>
+                <div className="absolute inset-0 bg-black/30"></div>
             </div>
             <div className="w-full z-10 min-h-screen relative">
                 <div className="absolute w-full md:h-[350px] bottom-19 md:bottom-1 flex flex-col gap-6 ">
