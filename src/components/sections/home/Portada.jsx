@@ -2,13 +2,10 @@ import imageHotel from '../../../assets/image/imagePortada.png';
 
 const Portada = () => {
     return (
-        <div className="bg-black min-h-[100vh] flex flex-col items-center justify-center text-white px-5 py-0 ">
-            <div className='img-portada absolute inset-0'>
-                <img src={imageHotel} alt="Portada" className="w-full h-full object-cover" />
-                <div className="absolute inset-0 bg-black/30"></div>
-            </div>
-            <div className="w-full z-10 min-h-screen relative">
-                <div className="absolute w-full md:h-[350px] bottom-19 md:bottom-1 flex flex-col gap-6 ">
+        <div className="min-h-[100vh] md:min-h-[500px] bg-amber-200 flex flex-col items-center justify-center text-white  py-0 relative ">
+            <img src={imageHotel} alt="Portada" className="w-full min-h-[100vh] md:min-h-[600px] object-cover" />
+            <div className="w-full z-10 h-full absolute top-0 left-0 flex items-center justify-center">
+                <div className="absolute w-full md:h-[350px] bottom-0 md:bottom-1 flex flex-col gap-6 px-5 ">
                     <h1 className="text-3xl md:text-6xl  mb-4 text-center md:text-left">
                         Find Your Best Staycation
                     </h1>
@@ -50,7 +47,7 @@ const Portada = () => {
                                 {/* Repite columnas iguales */}
                                 <div className="rounded-md flex-1 flex-col h-full px-2 md:px-4 pt-3 md:pt-5">
                                     <div className="mb-3 md:mb-5">
-                                        <span className="text-sm md:text-base font-bold">Check-in and Check-out 
+                                        <span className="text-sm md:text-base font-bold">Check-in and Check-out
                                             Date</span>
                                     </div>
                                     <div className="flex items-center w-full min-h-[50px] md:min-h-[56px] bg-[#f6f6f6] 
