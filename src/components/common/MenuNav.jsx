@@ -7,7 +7,7 @@ const MenuNav = () => {
     const [open, setOpen] = useState(false)
 
     return (
-        <nav className="text-gray-200 fixed w-full z-30 backdrop-blur-sm menuNav">
+        <nav className="text-gray-200 fixed w-full z-30  menuNav bg-[#191919]">
             <div className="container mx-auto flex gap-8 items-center p-4">
                 <div className="flex-1 flex items-center gap-8">
                     {/* Logo */}
