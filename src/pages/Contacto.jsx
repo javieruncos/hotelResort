@@ -3,10 +3,10 @@ import React from 'react';
 const Contacto = () => {
     return (
         <section id="contacto" className="bg-gray-50 py-16">
-            <div className="container mx-auto px-5">
+            <div className="container mx-auto px-5 mt-19">
                 {/* Título */}
                 <div className="text-center mb-10">
-                    <h2 className="text-3xl md:text-4xl font-bold text-gray-900">Contáctanos</h2>
+                    <h2 className="text-4xl md:text-6xl font-bold text-gray-900">Contáctanos</h2>
                     <p className="text-gray-600 mt-3 max-w-2xl mx-auto">
                         ¿Tienes dudas o quieres reservar? Completa el formulario o comunícate con nosotros directamente.
                     </p>
@@ -22,7 +22,7 @@ const Contacto = () => {
                                 <label className="block text-sm font-medium text-gray-700">Nombre completo</label>
                                 <input
                                     type="text"
-                                    className="w-full mt-1 px-4 py-2 border rounded-lg focus:ring-2 focus:ring-amber-400 outline-none"
+                                    className="w-full mt-1 px-4 py-2 border rounded-lg focus:ring-2 focus:ring-gray-400 outline-none"
                                     placeholder="Tu nombre"
                                 />
                             </div>
@@ -30,7 +30,7 @@ const Contacto = () => {
                                 <label className="block text-sm font-medium text-gray-700">Correo electrónico</label>
                                 <input
                                     type="email"
-                                    className="w-full mt-1 px-4 py-2 border rounded-lg focus:ring-2 focus:ring-amber-400 outline-none"
+                                    className="w-full mt-1 px-4 py-2 border rounded-lg focus:ring-2 focus:ring-gray-400 outline-none"
                                     placeholder="correo@ejemplo.com"
                                 />
                             </div>
@@ -38,7 +38,7 @@ const Contacto = () => {
                                 <label className="block text-sm font-medium text-gray-700">Teléfono</label>
                                 <input
                                     type="tel"
-                                    className="w-full mt-1 px-4 py-2 border rounded-lg focus:ring-2 focus:ring-amber-400 outline-none"
+                                    className="w-full mt-1 px-4 py-2 border rounded-lg focus:ring-2 focus:ring-gray-400 outline-none"
                                     placeholder="+54 9 11 2345 6789"
                                 />
                             </div>
@@ -46,13 +46,13 @@ const Contacto = () => {
                                 <label className="block text-sm font-medium text-gray-700">Mensaje</label>
                                 <textarea
                                     rows="4"
-                                    className="w-full mt-1 px-4 py-2 border rounded-lg focus:ring-2 focus:ring-amber-400 outline-none"
+                                    className="w-full mt-1 px-4 py-2 border rounded-lg focus:ring-2 focus:ring-gray-400 outline-none"
                                     placeholder="Escribe tu mensaje aquí..."
                                 ></textarea>
                             </div>
                             <button
                                 type="submit"
-                                className="w-full py-3 bg-amber-500 text-white font-semibold rounded-lg hover:bg-amber-600 transition"
+                                className="w-full py-3 bg-black text-white font-semibold rounded-lg hover:bg-gray-600 transition"
                             >
                                 Enviar mensaje
                             </button>

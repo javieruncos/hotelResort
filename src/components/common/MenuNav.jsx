@@ -18,9 +18,9 @@ const MenuNav = () => {
                     <a href="#" className="text-xl pb-1 font-bold">Gran vista</a>
                     {/* Menú desktop */}
                     <ul className="hidden md:flex gap-6">
-                        <li><a href="#" className="hover:text-white">Inicio</a></li>
-                        <li><a href="#" className="hover:text-white">Servicios</a></li>
-                        <li><a href="#" className="hover:text-white">Contacto</a></li>
+                        <li><a href="/" className="hover:text-white">Inicio</a></li>
+                        <li><a href="/nosotros" className="hover:text-white">Nosotros</a></li>
+                        <li><a href="/contacto" className="hover:text-white">Contacto</a></li>
                     </ul>
                 </div>
                 <div className="hidden md:flex items-center gap-4 text-gray-300">
