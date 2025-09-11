@@ -46,7 +46,7 @@ const Nosotros = () => {
             </section>
             <section className="py-12 md:py-20">
                 <div className="container mx-auto px-3 md:px-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 text-center">
-                    <div className="p-8 md:p-12 bg-white shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl border border-gray-100">
+                    <div className="p-8 md:p-12 bg-gray-200 shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl border border-gray-100">
                         <i className="bi bi-bullseye text-4xl md:text-5xl text-gray-600"></i>
                         <h3 className="text-lg md:text-xl font-semibold mt-3 md:mt-4">Misión</h3>
                         <p className="text-gray-600 mt-2 text-sm md:text-base">
@@ -54,7 +54,7 @@ const Nosotros = () => {
                             personalizada, superando sus expectativas en cada visita
                         </p>
                     </div>
-                    <div className="p-8 md:p-12 bg-white shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl border border-gray-100">
+                    <div className="p-8 md:p-12 bg-gray-200 shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl border border-gray-100">
                         <i className="bi bi-eye text-4xl md:text-5xl text-gray-600"></i>
                         <h3 className="text-lg md:text-xl font-semibold mt-3 md:mt-4">Visión</h3>
                         <p className="text-gray-600 mt-2 text-sm md:text-base">
@@ -62,7 +62,7 @@ const Nosotros = () => {
                             de servicio y compromiso con el bienestar de nuestros huéspedes y colaboradores.
                         </p>
                     </div>
-                    <div className="p-8 md:p-12 bg-white shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl border border-gray-100">
+                    <div className="p-8 md:p-12 bg-gray-200 shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl border border-gray-100">
                         <i className="bi bi-star text-4xl md:text-5xl text-gray-600"></i>
                         <h3 className="text-lg md:text-xl font-semibold mt-3 md:mt-4">Valores</h3>
                         <p className="text-gray-600 mt-2 text-sm md:text-base">
@@ -75,19 +75,19 @@ const Nosotros = () => {
             <section className="container mx-auto px-3 md:px-5 py-8 md:py-12 text-center">
                 <h2 className="text-2xl md:text-3xl font-bold mb-6 md:mb-8">Nuestras Instalaciones</h2>
                 <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 md:gap-6">
-                    <div className="p-4 md:p-6 bg-white shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl">
+                    <div className="p-4 md:p-6 bg-gray-200 shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl">
                         <i className="bi bi-water text-2xl md:text-3xl text-gray-400"></i>
                         <p className="mt-2 font-semibold text-sm md:text-base">Piscina</p>
                     </div>
-                    <div className="p-4 md:p-6 bg-white shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl">
+                    <div className="p-4 md:p-6 bg-gray-200 shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl">
                         <i className="bi bi-cup-hot text-2xl md:text-3xl text-gray-400"></i>
                         <p className="mt-2 font-semibold text-sm md:text-base">Restaurante</p>
                     </div>
-                    <div className="p-4 md:p-6 bg-white shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl">
+                    <div className="p-4 md:p-6 bg-gray-200 shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl">
                         <i className="bi bi-heart-pulse text-2xl md:text-3xl text-gray-400"></i>
                         <p className="mt-2 font-semibold text-sm md:text-base">Spa & Wellness</p>
                     </div>
-                    <div className="p-4 md:p-6 bg-white shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl">
+                    <div className="p-4 md:p-6 bg-gray-200 shadow-[0_4px_10px_rgba(0,0,0,0.10)] rounded-2xl">
                         <i className="bi bi-bicycle text-2xl md:text-3xl text-gray-400"></i>
                         <p className="mt-2 font-semibold text-sm md:text-base">Gimnasio</p>
                     </div>
@@ -97,21 +97,21 @@ const Nosotros = () => {
                 <div className="container mx-auto px-3 md:px-5 text-center mt-6">
                     <h2 className="text-2xl md:text-3xl font-bold mb-6 md:mb-8">Lo que dicen nuestros huéspedes</h2>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 pt-3 md:pt-5">
-                        <div className="p-4 md:p-6 bg-white rounded-xl shadow-lg">
+                        <div className="p-4 md:p-6 bg-gray-200 rounded-xl shadow-lg">
                             <p className="text-gray-600 italic text-sm md:text-base">
                                 “Una experiencia inolvidable, el personal fue muy atento y las
                                 instalaciones impecables.”
                             </p>
                             <p className="mt-3 md:mt-4 font-semibold">- Laura M.</p>
                         </div>
-                        <div className="p-4 md:p-6 bg-white rounded-xl shadow-lg">
+                        <div className="p-4 md:p-6 bg-gray-200 rounded-xl shadow-lg">
                             <p className="text-gray-600 italic text-sm md:text-base">
                                 “El mejor hotel en el que he estado. Comida deliciosa y
                                 ubicación perfecta.”
                             </p>
                             <p className="mt-3 md:mt-4 font-semibold">- Carlos R.</p>
                         </div>
-                        <div className="p-4 md:p-6 bg-white rounded-xl shadow-lg">
+                        <div className="p-4 md:p-6 bg-gray-200 rounded-xl shadow-lg">
                             <p className="text-gray-600 italic text-sm md:text-base">
                                 “Spa increíble y habitaciones súper cómodas. Volveré sin
                                 dudarlo.”
